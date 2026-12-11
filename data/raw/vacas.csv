@@ -1,0 +1,9 @@
+id_vaca,nome,raca,idade_meses,producao_leite_kg_dia,meses_desde_ultimo_parto
+V01,Estrela,Gir,48,18.0,10
+V02,Flor,Girolando,36,22.0,8
+V03,Luna,Holandês,60,26.0,12
+V04,Bela,Gir,30,16.0,6
+V05,Nina,Girolando,42,20.0,9
+V06,Mel,Holandês,54,24.0,11
+V07,Chica,Gir,38,17.0,7
+V08,Rosa,Girolando,46,21.0,10
